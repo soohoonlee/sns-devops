@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: sns-app
-          image: springboot-sns:latest
+          image: ghcr.io/soohoonlee/sns-app:fec4de8
           imagePullPolicy: Never
           ports:
             - containerPort: 8080
