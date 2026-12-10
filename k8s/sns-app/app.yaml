@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: sns-app
-          image: ghcr.io/soohoonlee/sns-app:b79eaf9
+          image: ghcr.io/soohoonlee/sns-app:5bf2bd0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
